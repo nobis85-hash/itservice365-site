@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://itservice365.kz/sitemap.xml
