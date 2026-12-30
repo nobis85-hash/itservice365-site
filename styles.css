@@ -73,3 +73,14 @@
 .article-steps li{margin:0 0 14px}
 .home-blog .post-list{grid-template-columns:repeat(2,1fr);max-width:none}
 @media(max-width:800px){.home-blog .post-list{grid-template-columns:1fr}}
+
+/* v0.5.4 */
+.problem{border-top:1px solid var(--stroke);padding-top:26px;margin-top:30px}
+.problem h3{font-size:clamp(20px,2.4vw,24px);line-height:1.3;color:var(--ink);margin:0 0 12px;display:flex;gap:14px;align-items:baseline}
+.problem-num{font-size:14px;font-weight:800;color:#3f94ed;letter-spacing:.08em;flex:none}
+.problem-label{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 8px!important}
+.home-blog .post-list{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1000px){.home-blog .post-list{grid-template-columns:1fr}}
+.support-article{margin-top:16px}
+.support-article a{font-weight:700;color:var(--blue);text-decoration:none}
+.nowrap{white-space:nowrap}
